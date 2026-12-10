@@ -1,0 +1,98 @@
+[
+  {
+    "id": "p-fiscal",
+    "cat": "Economia",
+    "t": "Ajuste fiscal: PEC do Equilíbrio Fiscal",
+    "w": "Primeiro ato do governo, ainda na transição: uma PEC baseada no projeto do deputado Kim Kataguiri (2024) que desindexa benefícios previdenciários e assistenciais do salário mínimo (só inflação), desvincula os pisos de saúde e educação da receita, revisa o abono salarial e reduz renúncias fiscais. Economia projetada: R$ 1,1 trilhão até 2031. Prevê também fim dos supersalários, mudanças nas emendas parlamentares e nova lei complementar das finanças públicas.",
+    "pr": "Dívida bruta de 80,4% do PIB e déficit nominal de R$ 1,06 trilhão. O plano diz que Previdência e Assistência crescem perto de 6% ao ano, acima do limite de 2,5% do arcabouço, e cita um ajuste necessário de cerca de R$ 250 bilhões por ano.",
+    "h": "Por PEC e lei complementar, substituindo o arcabouço fiscal atual. O plano chama a medida de “remédio amargo”; o espaço aberto pagaria infraestrutura, segurança e corte de impostos.",
+    "b": "Segundo o plano: contas em ordem, espaço para investir e reduzir impostos. É projeção da campanha, não resultado garantido.",
+    "r": "Benefícios corrigidos só pela inflação e o fim dos pisos constitucionais de saúde e educação reduzem garantias hoje existentes (análise nossa). Uma PEC exige maioria qualificada, e o resumo não detalha o impacto sobre os mais pobres.",
+    "s": "Livro Amarelo, cap. I (p. 9–10)",
+    "u": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-missao/@@display-file/file/proposta-missao.pdf"
+  },
+  {
+    "id": "p-seg",
+    "cat": "Segurança Pública",
+    "t": "Guerra ao Crime e Direito Penal do Inimigo",
+    "w": "Declarar “Guerra ao Crime” no primeiro dia e aplicar o Direito Penal do Inimigo contra facções: decretos de Estado de Defesa em áreas dominadas, GLO com “força pesada” e intervenção federal. Uma Lei Antifacção permitiria banir organizações, retirar direitos políticos e civis e restringir a locomoção de membros comprovados, além de inverter o ônus da prova no confisco de bens. Prevê ainda superpresídios no modelo do CECOT, scanners em portos e fronteiras, drones e reconhecimento facial.",
+    "pr": "O plano diz que facções controlam cerca de 20% da população e que o arcabouço legal “garantista” pós-1988 não dá conta delas.",
+    "h": "Lei Antifacção, tribunais especializados, recursos sem efeito suspensivo, prazos de 30 e 60 dias, federalização dos casos de facção e proteção jurídica a agentes.",
+    "b": "Segundo o plano: retomada de territórios, fim do comando das facções a partir dos presídios e menos crimes de rua. Projeção da campanha.",
+    "r": "O plano afirma que as medidas cabem na Constituição, mas elas limitam direitos e a defesa; esse é o ponto mais disputado (análise nossa). O texto esclarece que o lema “Prendeu, Matou?” não significa matar criminosos, e não detalha custos nem prazos.",
+    "s": "Livro Amarelo, cap. II (p. 11–13)",
+    "u": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-missao/@@display-file/file/proposta-missao.pdf"
+  },
+  {
+    "id": "p-edu",
+    "cat": "Educação",
+    "t": "Ensino básico no modelo do Ceará, disciplina e fim das cotas",
+    "w": "Prioridade ao ensino básico: universalizar o modelo do Ceará e a alfabetização fônica, criar um código de conduta do estudante e um ranking de disciplina que modula o VAAR, converter escolas críticas em civis-militares (medida provisória) e reduzir a progressão continuada. No superior: mais recursos para STEM, abolir as cotas em favor de bolsas de mérito e trocar a autonomia universitária por “alinhamento estratégico”.",
+    "pr": "O plano cita o PISA 2022: 73% dos alunos sem o nível mínimo em matemática, 50% em leitura e 55% em ciências, além de violência e desordem nas escolas.",
+    "h": "Centralizando competências na União (nova base do Sistema Nacional de Educação), revendo o papel do ECA e criando grupo de trabalho para levar práticas do Ceará ao país.",
+    "b": "Segundo o plano: aprendizado melhor e salas mais ordeiras. Projeção, sem garantia.",
+    "r": "Concentrar poder na União e acabar com cotas e autonomia universitária são pontos muito disputados (análise nossa). Rever o ECA e punir estudantes exige mudança de lei, e o resumo não traz custos.",
+    "s": "Livro Amarelo, cap. IX (p. 30–32)",
+    "u": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-missao/@@display-file/file/proposta-missao.pdf"
+  },
+  {
+    "id": "p-saude",
+    "cat": "Saúde",
+    "t": "SUS Fila Zero: fila por risco e saúde digital",
+    "w": "Trocar a fila cronológica por fila por risco (ENER), criar o prontuário eletrônico nacional (PRONTO), um sistema digital com telemedicina e IA inspirado no DoctorSV de El Salvador, o modelo hub-and-spoke e um fundo (FNMA) com repasses a municípios condicionados a desempenho. Inclui integrar o Genomas Brasil ao prontuário e isenções fiscais para atividades esportivas.",
+    "pr": "Filas de meses, falta de médicos em regiões remotas, ausência de prontuário unificado e judicialização da saúde.",
+    "h": "Piloto em algumas cidades e depois expansão nacional. Critérios da fila: gravidade, risco de progressão, impacto funcional, vulnerabilidade social e tempo de espera. Meta citada: 80% de resolução na atenção primária.",
+    "b": "Segundo o plano: acesso mais rápido e vigilância epidemiológica em tempo real. Projeção.",
+    "r": "O plano fiscal também desvincula o piso da saúde da receita (p. 10); o resumo não explica como isso convive com as metas do SUS (análise nossa). Triagem por IA e dados genômicos levantam questões de privacidade, não detalhadas.",
+    "s": "Livro Amarelo, cap. VII (p. 25–26)",
+    "u": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-missao/@@display-file/file/proposta-missao.pdf"
+  },
+  {
+    "id": "p-infra",
+    "cat": "Infraestrutura",
+    "t": "Missão Rondon",
+    "w": "Elevar o investimento em infraestrutura de cerca de 2% para ao menos 4% do PIB, com concessões, PPPs e autorização ferroviária. Metas: 40 mil km de ferrovias (hoje cerca de 30 mil), Ferrogrão, FIOL, Alcântara-Açailândia e Transoceânica; ampliar portos e aeroportos no Norte e Nordeste; destravar a transmissão de energia, retomar Angra 3 e explorar hidrogênio verde.",
+    "pr": "O plano cita 11 mil obras federais paralisadas de um total de 21 mil, rodovias em mau estado e 26% da energia renovável cortada em 2024 por falta de transmissão.",
+    "h": "Seis diretrizes: mais investimento público condicionado à reforma fiscal, capital privado, capacitação técnica de municípios, reforma de licitações, licenciamento pela Lei 15.190/2025 com Licença Ambiental Especial e governança de projetos.",
+    "b": "Segundo o plano: menos Custo Brasil e mais integração regional. Projeção.",
+    "r": "Depende de o ajuste fiscal vir antes. Acelerar licenciamento e obras na Amazônia é ponto de disputa ambiental; o próprio plano nota que cerca de 95% do desmatamento ocorre perto de rodovias (o risco é análise nossa).",
+    "s": "Livro Amarelo, cap. VI (p. 23–24)",
+    "u": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-missao/@@display-file/file/proposta-missao.pdf"
+  },
+  {
+    "id": "p-social",
+    "cat": "Desenvolvimento Social",
+    "t": "Frentes Cidadãs e desfavelização",
+    "w": "Substituir o Bolsa Família por Frentes Cidadãs: frentes de trabalho remuneradas, para a população em idade ativa, em projetos de bem público. Em paralelo, a “desfavelização” prevê reurbanização por Zonas Econômicas Especiais em quatro fases: segurança, limpeza urbana, infraestrutura básica e implantação da ZEE.",
+    "pr": "Bolsa Família e BPC somaram cerca de R$ 285 bilhões em 2025, oito vezes mais que 15 anos antes; o déficit habitacional é de cerca de 6 milhões de moradias.",
+    "h": "Frentes de trabalho com inserção no mercado formal; moradia vertical de uso misto, segurança integrada e fundos de retenção de riqueza nas comunidades. O capítulo XIV, específico sobre desfavelização, não estava no trecho que lemos.",
+    "b": "Segundo o plano: mais produtividade e moradia formal. Projeção.",
+    "r": "O resumo não diz o que ocorre com quem não pode trabalhar nem como as famílias seriam realocadas (análise nossa). Regularização fundiária não aparece nos trechos lidos.",
+    "s": "Livro Amarelo, cap. V (p. 20–22) e cap. X (p. 35–36)",
+    "u": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-missao/@@display-file/file/proposta-missao.pdf"
+  },
+  {
+    "id": "p-estado",
+    "cat": "Reforma do Estado",
+    "t": "Consolidação municipal e Lei de Responsabilidade Gerencial",
+    "w": "Grande Consolidação Municipal: fundir municípios inviáveis, de 5.570 para algo próximo de 1.656 (referência: estudo da UFPB). E a Lei de Responsabilidade Gerencial: Comissariado Federal de Gestão Pública, metas (IDEB, saneamento, saúde), Tutela Gerencial com dupla assinatura, inelegibilidade para gestores que falham e repasse de fundos partidários ligado ao desempenho.",
+    "pr": "Segundo o plano, quase 90% dos municípios gastam mais com pessoal do que arrecadam em tributos próprios e dependem de repasses (R$ 196 bilhões do FPM no último ano).",
+    "h": "Critérios fiscais, geográficos, econômicos e urbanos; antigas sedes viram distritos ou subprefeituras; transição do FPM; cláusula antimáfia que permite ao STJ dissolver administrações capturadas pelo crime.",
+    "b": "Segundo o plano: serviços melhores e menos clientelismo. Projeção.",
+    "r": "A Constituição exige lei estadual e plebiscito para fundir municípios (art. 18, § 4º); o resumo não explica como isso seria feito (análise nossa). Inelegibilidade e controle federal sobre prefeitos tensionam a autonomia municipal.",
+    "s": "Livro Amarelo, caps. III–IV (p. 14–18)",
+    "u": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-missao/@@display-file/file/proposta-missao.pdf"
+  },
+  {
+    "id": "p-zee",
+    "cat": "Economia",
+    "t": "Zonas Econômicas Especiais, terras raras, agro e IA",
+    "w": "ZEEs com regime tributário próprio e licenças em até 15 dias, começando por Suape (PE), Pecém e Araripe (CE/PE) e Aratu-Camaçari (BA), além de ZEEs de defesa e de terras raras. Em terras raras: planta-piloto em 2029–2030 e cerca de R$ 20 bilhões em dez anos (50% BNDES). O AgroBrasil 2030 e o Marco Brasileiro da IA completam o pacote.",
+    "pr": "Desindustrialização, Custo Brasil, dependência da China (mais de 90% do refino de terras raras) e atraso em datacenters e IA.",
+    "h": "Isenção de direitos aduaneiros, regime específico de IBS/CBS, PPPs e consórcios públicos; acordos com EUA e União Europeia; PEC declarando terras raras questão de segurança nacional.",
+    "b": "Segundo o plano: indústria de maior valor, soberania tecnológica e exportação de alimentos e de capacidade de IA. Projeção.",
+    "r": "Depende de acordos externos e capital estrangeiro (35% de agências americanas), com risco de retaliação da China, que o próprio plano admite. O AgroBrasil propõe mineração controlada em terras indígenas e nenhum novo assentamento até os atuais produzirem, pontos disputados (análise nossa).",
+    "s": "Livro Amarelo, caps. X–XII (p. 34–43)",
+    "u": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-missao/@@display-file/file/proposta-missao.pdf"
+  }
+]

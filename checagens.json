@@ -1,0 +1,147 @@
+[
+  {
+    "q": "Renan Santos enviou ao banqueiro Daniel Vorcaro um áudio ameaçando prendê-lo, divulgado pelo The Intercept Brasil",
+    "v": "FALSO",
+    "x": "O áudio circulou nas redes em setembro de 2026, atribuído ao candidato e a uma suposta publicação do Intercept.",
+    "s": "A checagem informa que o Intercept Brasil não publicou esse áudio e que ele foi criado com inteligência artificial.",
+    "k": "Falso. O material é sintético, segundo a checagem.",
+    "l": [
+      {
+        "n": "Checagem (Imirante)",
+        "u": "https://m.imirante.com/noticias/brasil/2026/09/16/audio-de-renan-a-vorcaro-foi-criado-por-ia"
+      }
+    ]
+  },
+  {
+    "q": "Renan Santos postou uma foto “fazendo o L” para apoiar Lula no segundo turno",
+    "v": "FALSO",
+    "x": "Posts compartilharam uma selfie atribuída a ele após a eleição do primeiro turno.",
+    "s": "O Aos Fatos (13/10/2026) diz que não é verdade e que a imagem foi gerada por IA.",
+    "k": "Falso.",
+    "l": [
+      {
+        "n": "Aos Fatos",
+        "u": "https://www.aosfatos.org/noticias/foto-renan-santos-fazendo-L-ia/"
+      }
+    ]
+  },
+  {
+    "q": "O TSE suspendeu a campanha de Renan Santos",
+    "v": "PARCIALMENTE VERDADEIRO",
+    "x": "Em 30/31 de agosto de 2026, o ministro Dias Toffoli suspendeu, por decisão individual, a propaganda digital, o repasse do fundo eleitoral e a participação em debates da chapa, apontando 16 perfis de redes informados fora do prazo.",
+    "s": "Em 1º de setembro o mesmo ministro liberou tudo. Especialistas ouvidos pela imprensa viram excesso; um cientista político ouvido pela Gazeta do Povo disse que havia respaldo legal por nem todos os meios digitais terem sido declarados.",
+    "k": "Aconteceu, mas foi decisão de um ministro, parcial e revertida em poucos dias. Não foi cassação de registro.",
+    "l": [
+      {
+        "n": "SBT News",
+        "u": "https://sbtnews.sbt.com.br/colunas/coluna-da-basilia/toffoli-proibe-propaganda-de-renan-santos-em-redes-sociais"
+      },
+      {
+        "n": "Correio Braziliense",
+        "u": "https://www.correiobraziliense.com.br/mundo/2026/09/7491922-por-que-o-tse-recuou-e-liberou-campanha-de-renan-santos.html"
+      },
+      {
+        "n": "Gazeta do Povo",
+        "u": "https://www.gazetadopovo.com.br/eleicoes/2026/suspensao-campanha-renan-santos-reforca-perfil-de-candidato-antissistema/"
+      }
+    ]
+  },
+  {
+    "q": "A candidatura de Renan Santos foi barrada pelo TSE",
+    "v": "FALSO",
+    "x": "A tese circulou durante a discussão sobre o registro, adiado pelo ministro.",
+    "s": "Ele disputou a eleição: aparece com 2.675.887 votos (2,24% dos válidos) e 4º lugar. Especialistas ouvidos pelo O Povo achavam difícil o indeferimento.",
+    "k": "Falso. Confirme os números no painel de resultados do TSE.",
+    "l": [
+      {
+        "n": "HubPolítico (dados TSE)",
+        "u": "https://hubpolitico.com.br/perfil/renansantos"
+      },
+      {
+        "n": "O Povo",
+        "u": "https://mais.opovo.com.br/jornal/farol/2026/09/01/renan-santos-diz-que-vai-pedir-liminar-contra-suspensao-de-candidatura.html"
+      }
+    ]
+  },
+  {
+    "q": "Renan Santos defendeu regime de exceção em favelas dominadas pelo crime",
+    "v": "VERDADEIRO",
+    "x": "Declaração dada em entrevista de 26/8/2026, segundo a imprensa.",
+    "s": "O Correio da Manhã relata a defesa dessa medida; o plano prevê declarar “guerra ao crime” no primeiro dia de governo.",
+    "k": "Verdadeiro. A manchete do mesmo veículo cita também “bomba atômica”; o contexto dessa fala não foi verificado aqui. Veja a entrevista completa antes de opinar.",
+    "l": [
+      {
+        "n": "Correio da Manhã",
+        "u": "https://www.correiodamanha.com.br/politica/2026/08/314567-renan-santos-defende-regime-de-excecao-em-favelas-e-bomba-atomica.html"
+      },
+      {
+        "n": "Gazeta do Povo",
+        "u": "https://www.gazetadopovo.com.br/eleicoes/2026/renan-santos-propoe-desfavelizacao-superpresidios-e-fim-do-bolsa-familia/"
+      }
+    ]
+  },
+  {
+    "q": "O plano do Missão manda prender e matar criminosos",
+    "v": "PARCIALMENTE VERDADEIRO",
+    "x": "O capítulo de segurança do plano se chama “Prendeu, Matou?”, e o lema circula como slogan.",
+    "s": "O texto diz que não se trata de prender e matar criminosos, mas de permitir que as forças de segurança tratem como inimigos quem ameaça os cidadãos e a soberania. Diz ainda que policiais devem capturar os líderes e, havendo perigo ou resistência, neutralizá-los “da maneira mais eficiente”, e prevê GLO com uso de força pesada em territórios dominados (p. 12–13).",
+    "k": "O plano nega a leitura literal, mas autoriza força letal contra resistência e retira direitos de membros de facções. Dizer que “manda matar” simplifica; dizer que não há risco letal também seria incorreto.",
+    "l": [
+      {
+        "n": "Livro Amarelo (TSE)",
+        "u": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-missao/@@display-file/file/proposta-missao.pdf"
+      }
+    ]
+  },
+  {
+    "q": "O plano do Missão acaba com o Bolsa Família",
+    "v": "VERDADEIRO",
+    "x": "Frase comum em resumos do plano de governo.",
+    "s": "O Livro Amarelo (p. 5–6 e 21–22) propõe substituir o Bolsa Família por Frentes Cidadãs: frentes de trabalho remuneradas para a população em idade ativa. O resumo cita gasto de cerca de R$ 285 bilhões com Bolsa Família e BPC em 2025.",
+    "k": "Verdadeiro no sentido literal: o programa atual seria substituído. Não é simples corte, pois o plano propõe trabalho remunerado a quem pode trabalhar; o que ocorre com quem não pode não está detalhado no resumo.",
+    "l": [
+      {
+        "n": "Livro Amarelo (TSE)",
+        "u": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-missao/@@display-file/file/proposta-missao.pdf"
+      },
+      {
+        "n": "SBT News",
+        "u": "https://sbtnews.sbt.com.br/noticia/eleicoes/pobreza-e-desigualdade-veja-propostas-de-renan-na-integra"
+      }
+    ]
+  },
+  {
+    "q": "Renan Santos cometeu erros e exageros em declarações de campanha",
+    "v": "VERDADEIRO",
+    "x": "Checagens do segundo semestre de 2026.",
+    "s": "A Lupa apontou erro ao criticar adversários e ao elogiar a educação nos EUA, e exagero em dados de feminicídio e na votação sobre o fim da escala 6x1. O Aos Fatos também classificou como desinformativas falas de cinco presidenciáveis, Renan incluído.",
+    "k": "Verdadeiro, e o problema atinge vários candidatos, não só ele.",
+    "l": [
+      {
+        "n": "Lupa (Band)",
+        "u": "https://www.band.com.br/politica/lupa-renan-santos-erra-ao-criticar-adversarios-e-elogiar-educacao-nos-eua"
+      },
+      {
+        "n": "Aos Fatos",
+        "u": "https://www.aosfatos.org/noticias/presidenciaveis-distorcem-inventam-fatos-atacar-adversarios/"
+      }
+    ]
+  },
+  {
+    "q": "O Missão não elegeu nenhum parlamentar em 2026",
+    "v": "FALSO",
+    "x": "Afirmação comum após o resultado presidencial.",
+    "s": "Levantamentos das eleições de 4/10/2026 mostram 1 deputado federal eleito pelo partido.",
+    "k": "Falso, embora a bancada seja mínima diante dos 121 deputados do PL.",
+    "l": [
+      {
+        "n": "Correio da Manhã",
+        "u": "https://www.correiodamanha.com.br/politica/2026/10/amp/324403-pl-elege-121-deputados-e-tera-maior-bancada-da-camara-desde-a-constituicao-de-1988.html"
+      },
+      {
+        "n": "A Crítica",
+        "u": "https://acritica.net/nacional/pl-121-deputados-federais-maior-bancada-camara-2027/"
+      }
+    ]
+  }
+]
