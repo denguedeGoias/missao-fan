@@ -1,0 +1,195 @@
+# Configuração do painel (Pages CMS: https://app.pagescms.org)
+# Cada arquivo abaixo vira uma lista editável. Cada salvamento vira uma atualização no repositório.
+content:
+  - name: noticias
+    label: "Notícias"
+    type: file
+    path: data/noticias.json
+    list: true
+    fields:
+      - name: t
+        label: "Título"
+        type: string
+      - name: s
+        label: "Resumo (com suas palavras)"
+        type: text
+      - name: src
+        label: "Fonte (nome do veículo)"
+        type: string
+      - name: u
+        label: "Link da publicação (começa com https://)"
+        type: string
+      - name: g
+        label: "Categoria"
+        type: select
+        options:
+          values:
+            - "Partido"
+            - "Campanha"
+            - "Eleição"
+            - "Checagem"
+      - name: k
+        label: "Tipo"
+        type: select
+        options:
+          values:
+            - "Oficial (TSE)"
+            - "Jornalística"
+            - "Checagem independente"
+      - name: d
+        label: "Data (AAAA-MM-DD)"
+        type: string
+  - name: videos
+    label: "Vídeos"
+    type: file
+    path: data/videos.json
+    list: true
+    fields:
+      - name: c
+        label: "Categoria"
+        type: select
+        options:
+          values:
+            - "Entrevistas com Renan Santos"
+            - "Apresentação das propostas"
+            - "Debates políticos"
+            - "Explicações sobre o Partido Missão"
+            - "Análises e esclarecimentos"
+            - "Discursos e declarações"
+      - name: t
+        label: "Título"
+        type: string
+      - name: id
+        label: "Código do vídeo no YouTube (os 11 caracteres depois de v=)"
+        type: string
+  - name: checagens
+    label: "Verdade ou Mentira?"
+    type: file
+    path: data/checagens.json
+    list: true
+    fields:
+      - name: q
+        label: "Afirmação checada"
+        type: text
+      - name: v
+        label: "Classificação"
+        type: select
+        options:
+          values:
+            - "VERDADEIRO"
+            - "FALSO"
+            - "ENGANOSO"
+            - "FORA DE CONTEXTO"
+            - "SEM COMPROVAÇÃO"
+            - "PARCIALMENTE VERDADEIRO"
+      - name: x
+        label: "Contexto"
+        type: text
+      - name: s
+        label: "O que dizem as fontes"
+        type: text
+      - name: k
+        label: "Conclusão"
+        type: text
+      - name: l
+        label: "Fontes (links)"
+        type: object
+        list: true
+        fields:
+          - name: n
+            label: "Nome da fonte"
+            type: string
+          - name: u
+            label: "Link (https://)"
+            type: string
+  - name: propostas
+    label: "Propostas"
+    type: file
+    path: data/propostas.json
+    list: true
+    fields:
+      - name: id
+        label: "Identificador (minúsculas e hífen, ex.: p-saude; não repita)"
+        type: string
+      - name: cat
+        label: "Categoria"
+        type: select
+        options:
+          values:
+            - "Economia"
+            - "Segurança Pública"
+            - "Educação"
+            - "Saúde"
+            - "Infraestrutura"
+            - "Desenvolvimento Social"
+            - "Reforma do Estado"
+      - name: t
+        label: "Título"
+        type: string
+      - name: w
+        label: "O que é?"
+        type: text
+      - name: pr
+        label: "Problema que pretende resolver"
+        type: text
+      - name: h
+        label: "Como funcionaria"
+        type: text
+      - name: b
+        label: "Benefícios esperados"
+        type: text
+      - name: r
+        label: "Riscos, custos ou críticas"
+        type: text
+      - name: s
+        label: "Nome da fonte"
+        type: string
+      - name: u
+        label: "Link da fonte (https://)"
+        type: string
+  - name: partido
+    label: "Página: O Partido"
+    type: file
+    path: data/partido.json
+    list: true
+    fields:
+      - name: q
+        label: "Pergunta"
+        type: string
+      - name: a
+        label: "Resposta"
+        type: text
+      - name: f
+        label: "Fontes (links)"
+        type: object
+        list: true
+        fields:
+          - name: n
+            label: "Nome da fonte"
+            type: string
+          - name: u
+            label: "Link (https://)"
+            type: string
+  - name: renan
+    label: "Página: Renan Santos"
+    type: file
+    path: data/renan.json
+    list: true
+    fields:
+      - name: q
+        label: "Título do tópico"
+        type: string
+      - name: a
+        label: "Texto"
+        type: text
+      - name: f
+        label: "Fontes (links)"
+        type: object
+        list: true
+        fields:
+          - name: n
+            label: "Nome da fonte"
+            type: string
+          - name: u
+            label: "Link (https://)"
+            type: string
